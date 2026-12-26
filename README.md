@@ -2,9 +2,7 @@
 
 This dark theme pairs the SynthWave ’84 palette with four Stillframe wallpapers. Each wallpaper has a silent intro that settles into the desktop image.
 
-[![Causeway, Vacancy, Cassette, Encore](screenshots/gallery.webp)](screenshots/intros.mp4)
-
-[Watch the four intros together](screenshots/intros.mp4)
+![Causeway, Vacancy, Cassette, Encore](screenshots/gallery.webp)
 
 ## Install
 
